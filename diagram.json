@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "author": "Harshu",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-mpu6050", "id": "mpu", "top": 60, "left": 340, "attrs": {} },
+    { "type": "wokwi-buzzer", "id": "bz1", "top": -120, "left": 90, "attrs": { "volume": "0.1" } },
+    { "type": "wokwi-led", "id": "led1", "top": -130, "left": 260, "attrs": { "color": "red" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": -50, "left": 230, "attrs": { "value": "220" } }
+  ],
+  "connections": [
+    [ "mpu:VCC", "uno:5V", "red", [] ],
+    [ "mpu:GND", "uno:GND.2", "black", [] ],
+    [ "mpu:SDA", "uno:A4", "green", [] ],
+    [ "mpu:SCL", "uno:A5", "orange", [] ],
+    [ "bz1:1", "uno:GND.1", "black", [] ],
+    [ "bz1:2", "uno:8", "blue", [] ],
+    [ "uno:9", "led1:A", "purple", [] ],
+    [ "led1:C", "r1:1", "gray", [] ],
+    [ "r1:2", "uno:GND.3", "black", [] ]
+  ],
+  "dependencies": {}
+}
