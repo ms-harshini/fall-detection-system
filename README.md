@@ -103,4 +103,4 @@ demo-alarm.png      Simulation screenshot
 - Use the gyroscope data to also detect body orientation after a fall.
 
 **Author:** Mitnala Sree Harshini
-**LinkedIn:** [Mitnala Sree Harshini](https://www.linkedin.com/in/your-profile/)
+**LinkedIn:** [Mitnala Sree Harshini](www.linkedin.com/in/sreeharshinimitnala)
