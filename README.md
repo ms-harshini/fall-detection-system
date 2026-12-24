@@ -101,3 +101,6 @@ demo-alarm.png      Simulation screenshot
 - Add a cancel button so a person can stop a false alarm.
 - Send an alert over Wi-Fi or Bluetooth using an ESP32.
 - Use the gyroscope data to also detect body orientation after a fall.
+
+**Author:** Mitnala Sree Harshini
+**LinkedIn:** [Mitnala Sree Harshini](https://www.linkedin.com/in/your-profile/)
