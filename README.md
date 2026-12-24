@@ -102,5 +102,3 @@ demo-alarm.png      Simulation screenshot
 - Send an alert over Wi-Fi or Bluetooth using an ESP32.
 - Use the gyroscope data to also detect body orientation after a fall.
 
-**Author:** Mitnala Sree Harshini
-**LinkedIn:** [Mitnala Sree Harshini](www.linkedin.com/in/sreeharshinimitnala)
